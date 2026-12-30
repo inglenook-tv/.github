@@ -9,5 +9,6 @@ an account.
 - Website: [inglenook.tv](https://inglenook.tv)
 - Source: [inglenook-tv/inglenook](https://github.com/inglenook-tv/inglenook) (MIT)
 
-Early days: it runs every day on one Raspberry Pi 4; the ready-to-flash
-image is still being put together.
+Early days: it's tested on the Raspberry Pi 4. To set one up, write the
+[latest image](https://github.com/inglenook-tv/inglenook/releases/latest) to a
+microSD card.
