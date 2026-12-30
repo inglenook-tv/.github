@@ -1,0 +1,13 @@
+# inglenook
+
+**inglenook** turns a Raspberry Pi 4 into a small, quiet TV box. It starts
+straight into a home screen of website cards that you drive with the TV
+remote you already have (HDMI-CEC). Every visit starts with an empty
+browser, ads are blocked, and nothing on the box needs a cloud service or
+an account.
+
+- Website: [inglenook.tv](https://inglenook.tv)
+- Source: [inglenook-tv/inglenook](https://github.com/inglenook-tv/inglenook) (MIT)
+
+Early days: it runs every day on one Raspberry Pi 4; the ready-to-flash
+image is still being put together.
